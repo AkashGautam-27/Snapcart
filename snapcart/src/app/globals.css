@@ -1,10 +1,29 @@
 @import "tailwindcss";
-.scrollbar-hide:-webkit-scrollbar{
-    display: none;
+
+:root {
+  --brand-green: #16a34a;
+  --brand-green-dark: #15803d;
+  --brand-green-soft: #f0fdf4;
+  --surface-bg: #f8fafc;
+  --card-border: #e5e7eb;
 }
 
-.scrollbar-hide{
-    -ms-overflow-style: none;
-    scrollbar-width: none;
+html {
+  scroll-behavior: smooth;
 }
 
+body {
+  background-color: #f8fafc;
+  color: #111827;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

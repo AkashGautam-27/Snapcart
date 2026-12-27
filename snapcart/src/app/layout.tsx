@@ -28,8 +28,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body className="w-full min-h-screen bg-linear-to-b from-green-200 to-white"  >
+    <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
+      <body className="w-full min-h-screen bg-[#f8fafc] text-gray-900 font-sans antialiased">
 
 
         <Provider>
